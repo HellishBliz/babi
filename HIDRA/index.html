@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website edukasi mengenal jenis-jenis babi di dunia: spesies liar dan ras ternak, lengkap dengan foto dan sumbernya." />
+  <title>Dunia Babi — Ensiklopedia Jenis-Jenis Babi di Dunia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark" aria-hidden="true">🐖</span>
+        <span class="brand-text">Dunia<strong>Babi</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#koleksi">Koleksi</a>
+        <a href="#fakta">Fakta</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">Ensiklopedia Visual</p>
+      <h1>Mengenal Jenis-Jenis Babi di Dunia</h1>
+      <p class="hero-sub">
+        Dari babi hutan liar yang menjelajah hutan Eurasia hingga puluhan ras ternak
+        unggulan dan spesies langka yang terancam punah. Jelajahi keragaman keluarga
+        <em>Suidae</em> lengkap dengan foto dan sumbernya.
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><span class="num" id="stat-total">0</span><span class="lbl">Jenis dibahas</span></div>
+        <div class="stat"><span class="num">3</span><span class="lbl">Kategori utama</span></div>
+        <div class="stat"><span class="num">15+</span><span class="lbl">Negara asal</span></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="koleksi" class="collection">
+      <div class="collection-head">
+        <h2>Koleksi Jenis Babi</h2>
+        <p>Cari berdasarkan nama, atau saring berdasarkan kategori.</p>
+      </div>
+
+      <div class="controls">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.35-4.35M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="search" placeholder="Cari babi… (mis. Babirusa, Duroc, hutan)" aria-label="Cari jenis babi" />
+        </div>
+        <div class="filters" id="filters" role="tablist" aria-label="Saring kategori">
+          <button class="filter-btn is-active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="liar">Spesies Liar</button>
+          <button class="filter-btn" data-filter="ternak">Ras Ternak</button>
+          <button class="filter-btn" data-filter="peliharaan">Ras Peliharaan</button>
+        </div>
+      </div>
+
+      <div class="grid" id="grid"><!-- kartu dirender oleh script.js --></div>
+      <p class="result-count" id="result-count"></p>
+      <p class="no-result" id="no-result" hidden>Tidak ada jenis babi yang cocok dengan pencarianmu.</p>
+    </section>
+
+    <section id="fakta" class="facts">
+      <h2>Fakta Singkat Tentang Babi</h2>
+      <div class="facts-grid">
+        <article class="fact-card">
+          <h3>Keluarga Suidae</h3>
+          <p>Semua babi termasuk famili <em>Suidae</em>, yang mencakup babi ternak, babi hutan, warthog, dan babirusa. Mereka adalah mamalia berkuku genap (Artiodactyla).</p>
+        </article>
+        <article class="fact-card">
+          <h3>Omnivora Cerdas</h3>
+          <p>Babi memakan tumbuhan maupun hewan kecil. Mereka dikenal sebagai salah satu mamalia paling cerdas, mampu mengenali cermin dan menyelesaikan teka-teki sederhana.</p>
+        </article>
+        <article class="fact-card">
+          <h3>Penjelajah Dunia</h3>
+          <p>Babi hutan (<em>Sus scrofa</em>) adalah leluhur hampir semua babi ternak dan termasuk mamalia darat dengan persebaran paling luas di Bumi.</p>
+        </article>
+        <article class="fact-card">
+          <h3>Berkubang Bukan Karena Kotor</h3>
+          <p>Babi berkubang di lumpur untuk mengatur suhu tubuh dan melindungi kulit dari sengatan matahari serta parasit—karena mereka punya sedikit kelenjar keringat.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tentang" class="about">
+      <h2>Tentang Situs Ini</h2>
+      <p>
+        <strong>DuniaBabi</strong> adalah situs edukasi yang merangkum keragaman jenis babi di
+        seluruh dunia, mulai dari spesies liar hingga ras ternak hasil seleksi peternak selama
+        ratusan tahun. Tujuannya sederhana: memberi gambaran ilmiah yang ringkas dan mudah dipahami.
+      </p>
+      <p class="credit-note">
+        Seluruh foto bersumber dari <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>
+        dan digunakan sesuai lisensinya. Sumber lengkap tiap foto dicantumkan tepat di bawah gambar pada masing-masing kartu.
+        Daftar dan data ras dirujuk dari <a href="https://id.wikipedia.org/wiki/Daftar_ras_babi" target="_blank" rel="noopener">Daftar ras babi — Wikipedia</a>,
+        lalu dirangkum dan ditulis ulang.
+      </p>
+    </section>
+  </main>
+
+  <!-- Modal detail -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Tutup">&times;</button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="badge" id="modal-badge"></span>
+        <h3 id="modal-title"></h3>
+        <p class="sci" id="modal-sci"></p>
+        <dl class="specs" id="modal-specs"></dl>
+        <p id="modal-desc"></p>
+        <p class="source" id="modal-source"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> DuniaBabi — Dibuat untuk tujuan edukasi.</p>
+      <p class="muted">Foto: Wikimedia Commons (lisensi tercantum di tiap gambar). Teks: rangkuman dari sumber publik yang ditulis ulang.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
